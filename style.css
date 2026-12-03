@@ -315,3 +315,10 @@ body.page-project-mode .top { display: none; }
 .ui-card .cover-frame .media img, .ui-card .cover-subject {object-fit:contain;padding:6px;box-sizing:border-box;}
 
 .ui-card .cover-frame .media img, .ui-card .cover-subject {padding:0;scale:1.35;transform-origin:center;}
+
+/* Compact project browsing at 50% desktop content width. */
+.project-page-media { width:50%; margin-inline:auto; }
+.project-page-media .project-image { min-height:120px; }
+.project-page-media img { height:auto; }
+.project-page-media .project-model { text-align:center; }
+@media(max-width:900px){.project-page-media{width:100%;}}

@@ -1,7 +1,29 @@
+
+const lazyImages = new Set();
+const lazyObserver = 'IntersectionObserver' in window ? new IntersectionObserver(entries => {
+  for (const entry of entries) if (entry.isIntersecting) {
+    const image = entry.target;
+    image.src = image.dataset.pendingSrc;
+    delete image.dataset.pendingSrc;
+    lazyObserver.unobserve(image); lazyImages.delete(image);
+  }
+}, {rootMargin:'180px 0px'}) : null;
+function deferImage(image, src) {
+  image.loading = 'lazy'; image.decoding = 'async';
+  if (!lazyObserver) {image.src = src;return;}
+  image.dataset.pendingSrc = src;
+  lazyImages.add(image); lazyObserver.observe(image);
+}
+function pruneLazyImages() {
+  for (const image of lazyImages) if (!image.isConnected) {
+    lazyObserver.unobserve(image); lazyImages.delete(image);
+  }
+}
+const cardThumbs = {"assets/ramen-shop/ramen-shop-hero.webp": "assets/thumbs/cyberpunk-noodle.webp", "assets/battlefield-ruins/battlefield-ruins-main.webp": "assets/thumbs/battlefield-ruins.webp", "assets/abandoned-church/hero.webp": "assets/thumbs/abandoned-church.webp", "assets/tank/hero.webp": "assets/thumbs/panzer-iv.webp", "assets/game-ui/logo.webp": "assets/thumbs/game-ui.webp", "assets/board-game/physical-cover.webp": "assets/thumbs/board-game-skins.webp", "assets/character-concept/ensemble.webp": "assets/thumbs/character-concept.webp"};
 import { characterMedia } from './character-media.js?v=21';
 const labels = { ui: '游戏 UI', '3d': '3D 美术', '2d': '2D 设计' };
 const storageKey = 'huiyi-standalone-portfolio-v1';
-const draftVersion = 28;
+const draftVersion = 30;
 const query = selector => document.querySelector(selector);
 const projectList = query('#projects');
 const projectView = query('#project-view');
@@ -117,12 +139,15 @@ function cover(project) {
   const image = element('img');
   image.alt = project.title + ' 封面';
   image.addEventListener('error', () => media.replaceWith(artwork(project.category)), { once: true });
-  image.src = project.cover;
+  image.loading = 'lazy';
+  image.decoding = 'async';
+  deferImage(image, cardThumbs[project.cover] || project.cover);
   media.append(image);
   return media;
 }
 
 function renderProjects() {
+  pruneLazyImages();
   const shown = portfolio.projects.filter(project => currentCategory === 'all' || project.category === currentCategory);
   const groups = [
     { title: '3D 作品', projects: shown.filter(project => project.category === '3d') },
@@ -167,7 +192,7 @@ function projectCard(project) {
     const subject = element('img', 'cover-subject');
     subject.alt = '';
     subject.loading = 'lazy';
-    subject.src = ['character-concept', 'board-game-skins', 'game-ui'].includes(project.id) ? project.cover : 'assets/card-hover/' + project.id + '.webp';
+    deferImage(subject, ['character-concept', 'board-game-skins', 'game-ui'].includes(project.id) ? (cardThumbs[project.cover] || project.cover) : 'assets/card-hover/' + project.id + '.webp');
     subject.onerror = () => subject.remove();
     frame.append(media, subject);
     button.append(frame, copy);
@@ -331,7 +356,7 @@ function renderProjectPage(id) {
     video.src = project.demo;
     video.controls = true;
     video.playsInline = true;
-    video.preload = 'metadata';
+    video.preload = 'none';
     video.poster = project.cover;
     video.setAttribute('aria-label', project.title + '演示视频');
     frame.append(video);
@@ -344,7 +369,14 @@ function renderProjectPage(id) {
   if (project.id === 'panzer-iv' && project.model) {
     const viewer = element('div', 'project-model');
     media.append(viewer);
-    import('./tank-viewer.js').then(module => module.mountTank(viewer, project)).then(dispose => { if (viewer.isConnected) disposeProjectViewer = dispose; else dispose?.(); }).catch(() => { viewer.textContent = '模型查看器加载失败，请刷新重试。'; });
+    const launch = element('button', 'primary', '点击查看 3D 模型');
+    launch.type = 'button';
+    const poster = element('img'); poster.src = cardThumbs[project.cover] || project.cover; poster.alt = project.title; poster.loading = 'lazy'; poster.style.cssText = 'width:100%;max-height:360px;object-fit:contain';
+    viewer.append(poster, launch);
+    launch.addEventListener('click', () => {
+      viewer.replaceChildren(element('p', 'viewer-status', '正在加载模型…'));
+      import('./tank-viewer.js').then(module => { if (viewer.isConnected) return module.mountTank(viewer, project); }).then(dispose => { if (viewer.isConnected) disposeProjectViewer = dispose; else dispose?.(); }).catch(() => { viewer.textContent = '模型加载失败，请刷新重试。'; });
+    }, {once:true});
   } else if (embedUrl) {
     const frame = element('div', 'project-model project-sketchfab');
     const iframe = element('iframe');
@@ -391,7 +423,7 @@ function renderProjectPage(id) {
   imageUrls.forEach((src, index) => {
     const figure = element('figure', 'project-image');
     if (project.id === 'game-ui') {
-      figure.classList.add(src.endsWith('.gif') ? 'ui-animation' : 'ui-sheet');
+      figure.classList.add((/\.(gif|anim\.webp)$/i.test(src)) ? 'ui-animation' : 'ui-sheet');
       if (index === 6) media.append(element('h2', 'ui-motion-title', '动效展示'));
     }
     const character = project.id === 'character-concept' ? characterMedia.find(item => item.src === src) : null;
@@ -406,9 +438,10 @@ function renderProjectPage(id) {
     if (project.id === 'cyberpunk-noodle' && index < 7) figure.classList.add('ramen-render-image');
     if (project.id === 'battlefield-ruins' && index === 0) figure.classList.add('battlefield-hero-image');
     const image = element('img');
-    image.src = src;
+    deferImage(image, src);
     image.alt = project.title + (index ? ' 展示图 ' + index : ' 封面');
     image.loading = 'lazy';
+    image.decoding = 'async';
     if (character) {
       image.alt = character.caption;
       const zoom = element('a', 'character-image-link');
@@ -435,13 +468,7 @@ function renderProjectPage(id) {
   if (!imageUrls.length && !project.model) details.append(element('p', 'project-page-empty', '添加模型和展示图片后，这里会显示作品细节。'));
   if (project.model && project.id !== 'panzer-iv') details.append(externalLink('打开 3D 模型文件', project.model));
   if (project.demo && !inlineDemo) details.append(externalLink('观看视频 / 演示', project.demo));
-  if (project.id === 'battlefield-ruins') return;
-  for (const [label, value] of [['项目背景', project.background], ['设计与制作', project.process], ['成果与反思', project.result]]) {
-    if (!value) continue;
-    const section = element('section', 'project-detail-section');
-    section.append(element('h2', '', label), element('p', '', value));
-    details.append(section);
-  }
+
 }
 
 query('#project-back').addEventListener('click', () => {
@@ -732,7 +759,7 @@ function updateDraftDefaults(draft, published) {
 
 async function initialize() {
   try {
-    const draft = JSON.parse(localStorage.getItem(storageKey));
+    const draft = new URLSearchParams(location.search).has('edit') ? JSON.parse(localStorage.getItem(storageKey)) : null;
     if (draft) {
       portfolio = parsePortfolio(draft);
       if (draft.version !== draftVersion) updateDraftDefaults(portfolio, await loadPublished());

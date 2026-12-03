@@ -205,9 +205,9 @@
       "summary": "赛博朋克风格拉面店场景，展示空间搭建、材质表现与霓虹灯光。",
       "role": "3D 场景建模、材质与灯光制作",
       "tools": "Unreal Engine, Substance 3D Designer, Substance 3D Sampler, Substance 3D Painter, Photoshop, Maya",
-      "background": "以夜间街边拉面摊为主题，结合霓虹灯牌、金属格栅与潮湿地面，营造赛博朋克城市氛围。",
-      "process": "搭建摊位、座椅、金属地面与墙面模块；使用灯牌、发光灯带、贴花和材质反射加强场景层次，并通过冷暖灯光突出空间重点。",
-      "result": "通过整体场景渲染、局部材质细节和资产拆解，展示环境搭建、材质制作与灯光氛围的完整过程。",
+      "background": "",
+      "process": "",
+      "result": "",
       "cover": "assets/ramen-shop/ramen-shop-hero.webp",
       "gallery": [
         "assets/ramen-shop/ramen-shop-wide-render.webp",
@@ -231,9 +231,9 @@
       "summary": "以巨龙遗骸、枯树与断剑构成的奇幻战场遗迹，呈现从雕刻、拓扑到引擎场景搭建的完整制作过程。",
       "role": "场景与道具模型制作、雕刻、拓扑、材质绘制及引擎内场景整合。",
       "tools": "ZBrush, Maya, TopoGun 2, Substance Painter, Unreal Engine 5",
-      "background": "以战争结束后的荒芜遗迹为主题，将巨龙骸骨、枯木和插入石中的断剑组合成具有叙事性的场景。整体先以黑白灰雕塑关系建立轮廓和层次，再通过暖色地面、金属与木质材质强化最终展示。",
-      "process": "在 ZBrush 中雕刻巨龙骨骸、枯树与墓石等有机资产；使用 Maya 整理场景与模型，并在 TopoGun 2 中完成高模到低模的拓扑；在 Substance Painter 中绘制材质，最后导入 Unreal Engine 5 完成场景布置、灯光和渲染。下方合并图集中展示了主要道具的线框与棋盘格检查视图。",
-      "result": "最终场景以断剑作为视觉焦点，巨龙骨架环绕其后，枯树与地面共同构成前中后景。作品展示了道具雕刻、低模拓扑、材质制作及实时引擎整合能力。",
+      "background": "",
+      "process": "",
+      "result": "",
       "cover": "assets/battlefield-ruins/battlefield-ruins-main.webp",
       "gallery": [
         "assets/battlefield-ruins/battlefield-ruins-sword-in-stone.webp",
@@ -285,7 +285,7 @@
         "assets/tank/wire-render.webp",
         "assets/tank/channels.webp",
         "assets/tank/checker.webp",
-        "assets/tank/three-views.svg"
+        "assets/tank/three-views.webp"
       ],
       "demo": "",
       "model": "assets/tank/tank.gltf"
@@ -308,11 +308,11 @@
         "assets/game-ui/tokens.webp",
         "assets/game-ui/type.webp",
         "assets/game-ui/promotion.webp",
-        "assets/game-ui/Like.gif",
-        "assets/game-ui/fire_1.gif",
-        "assets/game-ui/cards_light.gif",
-        "assets/game-ui/lihua.gif",
-        "assets/game-ui/laba.gif"
+        "assets/game-ui/Like.anim.webp",
+        "assets/game-ui/fire_1.anim.webp",
+        "assets/game-ui/cards_light.anim.webp",
+        "assets/game-ui/lihua.anim.webp",
+        "assets/game-ui/laba.anim.webp"
       ],
       "demo": ""
     },
@@ -326,16 +326,16 @@
       "background": "",
       "process": "",
       "result": "",
-      "cover": "assets/board-game/physical-cover.png",
+      "cover": "assets/board-game/physical-cover.webp",
       "gallery": [
-        "assets/board-game/troops.svg",
-        "assets/board-game/maps.svg",
-        "assets/board-game/empire.svg",
-        "assets/board-game/weather.svg",
-        "assets/board-game/equipment.svg",
-        "assets/board-game/missions.svg",
-        "assets/board-game/treasures.svg",
-        "assets/board-game/events-with-backs.svg"
+        "assets/board-game/troops.webp",
+        "assets/board-game/maps.webp",
+        "assets/board-game/empire.webp",
+        "assets/board-game/weather.webp",
+        "assets/board-game/equipment.webp",
+        "assets/board-game/missions.webp",
+        "assets/board-game/treasures.webp",
+        "assets/board-game/events-with-backs.webp"
       ],
       "demo": ""
     },
@@ -351,14 +351,14 @@
       "result": "",
       "cover": "assets/character-concept/ensemble.webp",
       "gallery": [
-        "assets/character-concept/chief-board.svg",
-        "assets/character-concept/priest-board.svg",
-        "assets/character-concept/blacksmith-board.svg",
-        "assets/character-concept/archer-board.svg",
-        "assets/character-concept/villager-board.svg",
+        "assets/character-concept/chief-board.webp",
+        "assets/character-concept/priest-board.webp",
+        "assets/character-concept/blacksmith-board.webp",
+        "assets/character-concept/archer-board.webp",
+        "assets/character-concept/villager-board.webp",
         "assets/character-concept/chifa.webp",
         "assets/character-concept/danxiao.webp",
-        "assets/character-concept/chen-board.svg",
+        "assets/character-concept/chen-board.webp",
         "assets/character-concept/farming-hero-poster.webp"
       ],
       "demo": ""
