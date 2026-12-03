@@ -1,0 +1,367 @@
+{
+  "profile": {
+    "name": "童天翼",
+    "subtitle": "作品集合集",
+    "bio": "",
+    "email": "1521181319@qq.com",
+    "resume": "",
+    "phone": "15067535396"
+  },
+  "experiences": [
+    {
+      "type": "education",
+      "period": "2025.09 — 2026.10",
+      "organization": "英国提赛德大学",
+      "role": "3D 游戏艺术硕士"
+    },
+    {
+      "type": "education",
+      "period": "2020.06 — 2024.02",
+      "organization": "新南威尔士大学",
+      "role": "设计本科"
+    },
+    {
+      "type": "education",
+      "period": "2015.09 — 2018.06",
+      "organization": "春晖中学",
+      "role": "高中学历"
+    },
+    {
+      "type": "internship",
+      "period": "2025.06 — 2025.08",
+      "organization": "杭州蓝比星科技有限公司",
+      "role": "设计师助理"
+    },
+    {
+      "type": "internship",
+      "period": "2025.03 — 2025.06",
+      "organization": "杭州每日给力科技有限公司",
+      "role": "2D 角色形象设计"
+    },
+    {
+      "type": "internship",
+      "period": "2024.01 — 2024.09",
+      "organization": "浙江秀和传媒集团有限公司",
+      "role": "开发组策划"
+    }
+  ],
+  "games": [
+    {
+      "title": "刺客信条：奥德赛",
+      "playtime": "130+ 小时",
+      "note": "通关"
+    },
+    {
+      "title": "刺客信条：大革命",
+      "playtime": "120+ 小时",
+      "note": "通关"
+    },
+    {
+      "title": "刺客信条：黑旗",
+      "playtime": "200+ 小时",
+      "note": "通关"
+    },
+    {
+      "title": "空洞骑士",
+      "playtime": "80+ 小时",
+      "note": "通关"
+    },
+    {
+      "title": "空洞骑士：丝之歌",
+      "playtime": "50+ 小时",
+      "note": ""
+    },
+    {
+      "title": "对马岛之魂",
+      "playtime": "80+ 小时",
+      "note": "通关"
+    },
+    {
+      "title": "塞尔达传说",
+      "playtime": "200+ 小时",
+      "note": "通关"
+    },
+    {
+      "title": "塞尔达传说：王国之泪",
+      "playtime": "120+ 小时",
+      "note": "通关"
+    },
+    {
+      "title": "黑神话：悟空",
+      "playtime": "120+ 小时",
+      "note": "全成就通关"
+    },
+    {
+      "title": "玛特的寻猫游戏",
+      "playtime": "80+ 小时",
+      "note": "全成就通关"
+    },
+    {
+      "title": "明日方舟",
+      "playtime": "活跃 7 年+",
+      "note": ""
+    },
+    {
+      "title": "明日方舟：终末地",
+      "playtime": "活跃半年+",
+      "note": ""
+    },
+    {
+      "title": "原神",
+      "playtime": "活跃 5 年",
+      "note": ""
+    },
+    {
+      "title": "崩坏：星穹铁道",
+      "playtime": "活跃 3 年+",
+      "note": ""
+    },
+    {
+      "title": "崩坏三",
+      "playtime": "活跃 1 年+",
+      "note": ""
+    },
+    {
+      "title": "Fate/Grand Order",
+      "playtime": "活跃 2 年+",
+      "note": ""
+    },
+    {
+      "title": "碧蓝航线",
+      "playtime": "活跃 2 年+",
+      "note": ""
+    },
+    {
+      "title": "战舰少女R",
+      "playtime": "活跃 5 年+",
+      "note": ""
+    },
+    {
+      "title": "永劫无间",
+      "playtime": "400+ 小时",
+      "note": ""
+    },
+    {
+      "title": "和平精英",
+      "playtime": "活跃 3 年+",
+      "note": ""
+    },
+    {
+      "title": "战舰联盟",
+      "playtime": "活跃 1 年+",
+      "note": ""
+    },
+    {
+      "title": "战舰世界",
+      "playtime": "活跃 2 年+",
+      "note": ""
+    },
+    {
+      "title": "怪物猎人：世界",
+      "playtime": "10+ 小时",
+      "note": ""
+    },
+    {
+      "title": "只狼：影逝二度",
+      "playtime": "50+ 小时",
+      "note": ""
+    },
+    {
+      "title": "王者荣耀",
+      "playtime": "活跃 8 年+",
+      "note": ""
+    },
+    {
+      "title": "火影忍者",
+      "playtime": "活跃 5 年+",
+      "note": ""
+    },
+    {
+      "title": "金铲铲之战",
+      "playtime": "活跃 3 年+",
+      "note": ""
+    },
+    {
+      "title": "全面战争模拟器",
+      "playtime": "20+ 小时",
+      "note": "通关"
+    },
+    {
+      "title": "链在一起",
+      "playtime": "5+ 小时",
+      "note": "通关"
+    },
+    {
+      "title": "影之刃零",
+      "playtime": "50+ 小时",
+      "note": "全成就通关"
+    }
+  ],
+  "projects": [
+    {
+      "id": "cyberpunk-noodle",
+      "title": "赛博朋克拉面店",
+      "category": "3d",
+      "summary": "赛博朋克风格拉面店场景，展示空间搭建、材质表现与霓虹灯光。",
+      "role": "3D 场景建模、材质与灯光制作",
+      "tools": "Unreal Engine, Substance 3D Designer, Substance 3D Sampler, Substance 3D Painter, Photoshop, Maya",
+      "background": "以夜间街边拉面摊为主题，结合霓虹灯牌、金属格栅与潮湿地面，营造赛博朋克城市氛围。",
+      "process": "搭建摊位、座椅、金属地面与墙面模块；使用灯牌、发光灯带、贴花和材质反射加强场景层次，并通过冷暖灯光突出空间重点。",
+      "result": "通过整体场景渲染、局部材质细节和资产拆解，展示环境搭建、材质制作与灯光氛围的完整过程。",
+      "cover": "assets/ramen-shop/ramen-shop-hero.webp",
+      "gallery": [
+        "assets/ramen-shop/ramen-shop-wide-render.webp",
+        "assets/ramen-shop/ramen-shop-front-view.webp",
+        "assets/ramen-shop/floor-material-detail.webp",
+        "assets/ramen-shop/wall-detail.webp",
+        "assets/ramen-shop/sign-counter-detail.webp",
+        "assets/ramen-shop/low-angle-lighting.webp",
+        "assets/ramen-shop/assets-breakdown.webp",
+        "assets/ramen-shop/material-overview.webp",
+        "assets/ramen-shop/material-grid.webp",
+        "assets/ramen-shop/material-floor.webp",
+        "assets/ramen-shop/material-circuit.webp"
+      ],
+      "demo": ""
+    },
+    {
+      "id": "battlefield-ruins",
+      "title": "战场遗迹",
+      "category": "3d",
+      "summary": "以巨龙遗骸、枯树与断剑构成的奇幻战场遗迹，呈现从雕刻、拓扑到引擎场景搭建的完整制作过程。",
+      "role": "场景与道具模型制作、雕刻、拓扑、材质绘制及引擎内场景整合。",
+      "tools": "ZBrush, Maya, TopoGun 2, Substance Painter, Unreal Engine 5",
+      "background": "以战争结束后的荒芜遗迹为主题，将巨龙骸骨、枯木和插入石中的断剑组合成具有叙事性的场景。整体先以黑白灰雕塑关系建立轮廓和层次，再通过暖色地面、金属与木质材质强化最终展示。",
+      "process": "在 ZBrush 中雕刻巨龙骨骸、枯树与墓石等有机资产；使用 Maya 整理场景与模型，并在 TopoGun 2 中完成高模到低模的拓扑；在 Substance Painter 中绘制材质，最后导入 Unreal Engine 5 完成场景布置、灯光和渲染。下方合并图集中展示了主要道具的线框与棋盘格检查视图。",
+      "result": "最终场景以断剑作为视觉焦点，巨龙骨架环绕其后，枯树与地面共同构成前中后景。作品展示了道具雕刻、低模拓扑、材质制作及实时引擎整合能力。",
+      "cover": "assets/battlefield-ruins/battlefield-ruins-main.webp",
+      "gallery": [
+        "assets/battlefield-ruins/battlefield-ruins-sword-in-stone.webp",
+        "assets/battlefield-ruins/battlefield-ruins-sword-detail.webp",
+        "assets/battlefield-ruins/battlefield-ruins-dragon-detail.webp",
+        "assets/battlefield-ruins/battlefield-ruins-low-angle.webp",
+        "assets/battlefield-ruins/battlefield-ruins-asset-breakdown.webp"
+      ],
+      "demo": ""
+    },
+    {
+      "id": "abandoned-church",
+      "title": "西式废弃教堂",
+      "category": "3d",
+      "summary": "废弃教堂场景，展示建筑结构、材质细节与光影氛围。",
+      "role": "",
+      "tools": "Maya, Unreal Engine 5, Substance Painter, ZBrush, Photoshop, Substance Designer",
+      "background": "",
+      "process": "",
+      "result": "",
+      "cover": "assets/abandoned-church/hero.webp",
+      "gallery": [
+        "assets/abandoned-church/full-scene.webp",
+        "assets/abandoned-church/arcade.webp",
+        "assets/abandoned-church/altar.webp",
+        "assets/abandoned-church/candles.webp",
+        "assets/abandoned-church/column-detail.webp",
+        "assets/abandoned-church/stained-glass.webp",
+        "assets/abandoned-church/lighting-workspace.webp",
+        "assets/abandoned-church/wireframe.webp",
+        "assets/abandoned-church/modular-assets.webp",
+        "assets/abandoned-church/material-channels.webp",
+        "assets/abandoned-church/materials.webp"
+      ],
+      "demo": "assets/abandoned-church/demo.mp4"
+    },
+    {
+      "id": "panzer-iv",
+      "title": "PANZER IV 坦克",
+      "category": "3d",
+      "summary": "二战德国坦克硬表面模型，展示硬表面结构建模与材质制作。",
+      "role": "",
+      "tools": "",
+      "background": "",
+      "process": "",
+      "result": "",
+      "cover": "assets/tank/hero.webp",
+      "gallery": [
+        "assets/tank/wire-render.webp",
+        "assets/tank/channels.webp",
+        "assets/tank/checker.webp",
+        "assets/tank/three-views.svg"
+      ],
+      "demo": "",
+      "model": "assets/tank/tank.gltf"
+    },
+    {
+      "id": "game-ui",
+      "title": "UI设计",
+      "category": "ui",
+      "summary": "海外飞行棋休闲小游戏，囊括了界面排版，棋盘皮肤，棋子皮肤，图标设计等",
+      "role": "",
+      "tools": "",
+      "background": "",
+      "process": "",
+      "result": "",
+      "cover": "assets/game-ui/logo.webp",
+      "gallery": [
+        "assets/game-ui/interfaces.webp",
+        "assets/game-ui/components.webp",
+        "assets/game-ui/boards.webp",
+        "assets/game-ui/tokens.webp",
+        "assets/game-ui/type.webp",
+        "assets/game-ui/promotion.webp",
+        "assets/game-ui/Like.gif",
+        "assets/game-ui/fire_1.gif",
+        "assets/game-ui/cards_light.gif",
+        "assets/game-ui/lihua.gif",
+        "assets/game-ui/laba.gif"
+      ],
+      "demo": ""
+    },
+    {
+      "id": "board-game-skins",
+      "title": "桌游设计",
+      "category": "2d",
+      "summary": "棋盘，卡面与棋子视觉设计，展示可玩性和卡面设计能力",
+      "role": "",
+      "tools": "",
+      "background": "",
+      "process": "",
+      "result": "",
+      "cover": "assets/board-game/physical-cover.png",
+      "gallery": [
+        "assets/board-game/troops.svg",
+        "assets/board-game/maps.svg",
+        "assets/board-game/empire.svg",
+        "assets/board-game/weather.svg",
+        "assets/board-game/equipment.svg",
+        "assets/board-game/missions.svg",
+        "assets/board-game/treasures.svg",
+        "assets/board-game/events-with-backs.svg"
+      ],
+      "demo": ""
+    },
+    {
+      "id": "character-concept",
+      "title": "角色概念设计",
+      "category": "2d",
+      "summary": "部族与江湖朋克角色概念，展示人物造型、武器装备、动作分镜与绘制过程。",
+      "role": "",
+      "tools": "",
+      "background": "",
+      "process": "",
+      "result": "",
+      "cover": "assets/character-concept/ensemble.webp",
+      "gallery": [
+        "assets/character-concept/chief-board.svg",
+        "assets/character-concept/priest-board.svg",
+        "assets/character-concept/blacksmith-board.svg",
+        "assets/character-concept/archer-board.svg",
+        "assets/character-concept/villager-board.svg",
+        "assets/character-concept/chifa.webp",
+        "assets/character-concept/danxiao.webp",
+        "assets/character-concept/chen-board.svg",
+        "assets/character-concept/farming-hero-poster.webp"
+      ],
+      "demo": ""
+    }
+  ]
+}
